@@ -2,4 +2,4 @@
 
 1. 部分手机出现引导层显示异常，如本应高亮部分变成黑色？
 
-A:在Manifest中指定开启显示引导层activity的硬件加速
+在Manifest中指定开启显示引导层activity的硬件加速
