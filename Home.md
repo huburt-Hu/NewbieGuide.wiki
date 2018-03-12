@@ -3,6 +3,10 @@ Welcome to the NewbieGuide wiki!
 
 ## 更新日志
 
+**v2.0.1**
+
+修复alwayShow设置无效问题
+
 **v2.0.0**
 
 规范包名以及分包，优化api调用方式
