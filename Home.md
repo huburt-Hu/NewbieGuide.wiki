@@ -3,6 +3,11 @@ Welcome to the NewbieGuide wiki!
 
 ## 更新日志
 
+**v2.1.0**
+
+新增显示次数控制；
+新增anchor实现局部显示引导层；
+
 **v2.0.1**
 
 修复alwayShow设置无效问题
