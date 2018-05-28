@@ -3,7 +3,7 @@ Welcome to the NewbieGuide wiki!
 
 ## 更新日志
 
-**v2.2.0**
+**v2.2.1**
 
 1) fix 4.4版本硬件加速问题；
 2) Controller新增showPreviewPage()方法显示前一页，showPage(int position)方法显示相应位置的page；
