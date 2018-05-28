@@ -3,6 +3,23 @@ Welcome to the NewbieGuide wiki!
 
 ## 更新日志
 
+**v2.2.0**
+
+1) fix 4.4版本硬件加速问题；
+2) Controller新增showPreviewPage()方法显示前一页，showPage(int position)方法显示相应位置的page；
+3) OnLayoutInflatedListener接口onLayoutInflated方法调整，新增参数Controller，用于page控制
+
+```
+public interface OnLayoutInflatedListener {
+
+    /**
+     * @param view       {@link com.app.hubert.guide.model.GuidePage#setLayoutRes(int, int...)}方法传入的layoutRes填充后的view
+     * @param controller {@link Controller}
+     */
+    void onLayoutInflated(View view, Controller controller);
+}
+```
+
 **v2.1.0**
 
 新增显示次数控制；
