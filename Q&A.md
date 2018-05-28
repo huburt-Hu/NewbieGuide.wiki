@@ -1,16 +1,16 @@
 ## Q&A
 
-###  部分手机出现引导层显示异常，如本应高亮部分变成黑色？**
+###  部分手机出现引导层显示异常，如本应高亮部分变成黑色？
 
 在Manifest中指定开启显示引导层activity的硬件加速
 
 
-###  引导层显示，但是高亮的view并没有高亮**
+###  引导层显示，但是高亮的view并没有高亮
 
 在显示引导层的时候确保高亮的view已显示在界面上
 
 
-###  从旧版本升级到v2.1.0时发生错误：java.lang.ClassCastExcetion:java.lang.Boolean cannot be cast to java.lang.Integer;**
+###  从旧版本升级到v2.1.0时发生错误：java.lang.ClassCastExcetion:java.lang.Boolean cannot be cast to java.lang.Integer;
 
 由于v2.1.0修改了Controller.java中label的SharedPreferences存储类型为int，之前版本为boolean。如果从之前版本升级到v2.1.0，会出现这个错误，修复方式是修改之前使用的label
 
