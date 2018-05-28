@@ -14,9 +14,9 @@
 
 由于v2.1.0修改了Controller.java中label的SharedPreferences存储类型为int，之前版本为boolean。如果从之前版本升级到v2.1.0，会出现这个错误，修复方式是修改之前使用的label
 
-### 升级到v2.2.0编译错误
+### 升级到v2.2.1编译错误
 
-2.2.0版本调整了OnLayoutInflatedListener接口的方法，新增了一个参数Controller方便page控制
+2.2.1版本调整了OnLayoutInflatedListener接口的方法，新增了一个参数Controller方便page控制
 ```
 public interface OnLayoutInflatedListener {
 
