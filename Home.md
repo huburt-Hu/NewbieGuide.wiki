@@ -3,6 +3,10 @@ Welcome to the NewbieGuide wiki!
 
 ## 更新日志
 
+**v2.2.2**
+
+fix #40
+
 **v2.2.1**
 
 1) fix 4.4版本硬件加速问题；
