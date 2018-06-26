@@ -5,7 +5,7 @@ Welcome to the NewbieGuide wiki!
 
 ### v2.2.2
 
-fix #40
+fix #40 Shape类型为"CIRCLE",设置padding值是无效
 
 ### v2.2.1
 
