@@ -3,6 +3,12 @@ Welcome to the NewbieGuide wiki!
 
 ## 更新日志
 
+### v2.3.0
+
+可添加指定区域的高亮；
+可添加相对高亮位置的引导布局；
+增加recylerview中使用demo；
+
 ### v2.2.2
 
 fix #40 Shape类型为"CIRCLE",设置padding值是无效
