@@ -5,9 +5,9 @@ Welcome to the NewbieGuide wiki!
 
 ### v2.3.0
 
-可添加指定区域的高亮；
-可添加相对高亮位置的引导布局；
-增加recylerview中使用demo；
+可添加指定区域的高亮；  
+可添加相对高亮位置的引导布局；  
+增加recylerview中使用demo；  
 
 ### v2.2.2
 
