@@ -8,6 +8,7 @@ Welcome to the NewbieGuide wiki!
 可添加指定区域的高亮；  
 可添加相对高亮位置的引导布局；  
 增加recylerview中使用demo；  
+默认anchor由decorView更改为android.R.id.content  
 
 ### v2.2.2
 
