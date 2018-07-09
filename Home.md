@@ -1,7 +1,7 @@
 Welcome to the NewbieGuide wiki!
 
 
-## [更新日志](https://github.com/huburt-Hu/NewbieGuide/wiki/更新日志)
+## [更新日志](https://github.com/huburt-Hu/NewbieGuide/wiki/update-log)
 
 
 
