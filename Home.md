@@ -2,6 +2,9 @@ Welcome to the NewbieGuide wiki!
 
 ## 更新日志
 
+**v2.4.2**
+fix bug #57 #59
+
 **v2.4.0**
 
 新增给高亮位置设置点击事件；  
