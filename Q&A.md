@@ -38,3 +38,8 @@ public interface OnLayoutInflatedListener {
 }
 ```
 升级到2.2.0需要将该接口的所有实现（匿名类）添加controller入参。
+
+
+### 引导层显示时机
+
+有时需要高亮的view可能在Scrollview或者Recylerview中，并且初始并不可见，只有滑动后才可见。这种情况需要自己判断需要高亮的view是否在屏幕可见，可见的情况才调用NewbieGuide的api显示引导层。具体如何判断请自己搜索对应方法。
